@@ -19,7 +19,7 @@ am Gymnasium Neufeld (21.12.2026) von Denis Dréano.
 | 10 | 10 · Post-Training: vom Basismodell zum Assistenten | [öffnen](https://colab.research.google.com/github/dreanod/neufeld-ki/blob/main/10-post-training.ipynb) |
 | 11 | 11 · Zusammenfassung: das ganze Bild | [öffnen](https://colab.research.google.com/github/dreanod/neufeld-ki/blob/main/11-zusammenfassung.ipynb) |
 
-`demo.ipynb`: Gerüst für die Live-Demo der Lektion.
+`demo-01` … `demo-06`: Gerüste für die Live-Demos der Lektion (eine pro Notebook mit Demo).
 
 **In Colab:** *Laufzeit → Laufzeittyp ändern → T4-GPU*. Lokal braucht es mindestens 16 GB Arbeitsspeicher.
 
