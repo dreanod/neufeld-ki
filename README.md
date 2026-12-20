@@ -13,7 +13,8 @@ Live-Demos der Probelektion «Sprachmodelle» am Gymnasium Neufeld (21.12.2026) 
 | 05 | 05 · Neuronale Netzwerke | [öffnen](https://colab.research.google.com/github/dreanod/neufeld-ki/blob/main/demo-05-neuronale-netze.ipynb) |
 | 09 | 09 · Vortraining | [öffnen](https://colab.research.google.com/github/dreanod/neufeld-ki/blob/main/demo-09-modell-training.ipynb) |
 
-**In Colab:** *Laufzeit → Laufzeittyp ändern → T4-GPU*. Lokal braucht es mindestens 16 GB Arbeitsspeicher.
+**In Colab:** *Laufzeit → Laufzeittyp ändern → T4-GPU*.
 
-Demonstrationsmodell: [Apertus Mini](https://huggingface.co/swiss-ai/Apertus-v1.1-4B) (EPFL, ETH Zürich, CSCS).
+Diese Colab-Versionen benutzen das kleinere Modell [Apertus-v1.1-0.5B](https://huggingface.co/swiss-ai/Apertus-v1.1-0.5B) (EPFL, ETH Zürich, CSCS).
+In der Lektion wird [Apertus Mini](https://huggingface.co/swiss-ai/Apertus-v1.1-4B) verwendet (lokal, mindestens 16 GB Arbeitsspeicher).
 Texte in `data/`: gemeinfrei (Projekt Gutenberg), siehe `data/ATTRIBUTION.md`.
